@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>O Caminho do Ouro Verde — Soja Sustentável e Biogás</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+
+    <!-- Barra de acessibilidade -->
+    <div class="accessibility-bar" id="accessibility-bar" role="toolbar" aria-label="Ferramentas de acessibilidade">
+      <button class="a11y-toggle" id="a11y-toggle" aria-expanded="false" aria-controls="a11y-panel" aria-label="Abrir painel de acessibilidade">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 22V13M12 13l-4 3M12 13l4 3M7 10l5 3 5-3M7 10L5 7h14l-2 3"/></svg>
+        <span>Acessibilidade</span>
+      </button>
+      <div class="a11y-panel" id="a11y-panel" role="group" aria-label="Opções de acessibilidade">
+        <span class="a11y-label">Tamanho do texto:</span>
+        <button class="a11y-btn" id="font-decrease" aria-label="Diminuir tamanho da fonte">A−</button>
+        <button class="a11y-btn" id="font-reset" aria-label="Resetar tamanho da fonte">A</button>
+        <button class="a11y-btn" id="font-increase" aria-label="Aumentar tamanho da fonte">A+</button>
+        <span class="a11y-divider" aria-hidden="true"></span>
+        <button class="a11y-btn a11y-contrast" id="high-contrast" aria-label="Ativar alto contraste" aria-pressed="false">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2v20"/><path d="M12 12a10 10 0 0 1 0-10"/></svg>
+          Alto Contraste
+        </button>
+      </div>
+    </div>
+
+    <!-- Cabeçalho e navegação -->
+    <header class="site-header" id="top">
+      <nav class="nav-container" role="navigation" aria-label="Navegação principal">
+        <a href="#top" class="nav-logo" aria-label="Voltar ao início">
+          <span class="logo-icon" aria-hidden="true">🌱</span>
+          <span class="logo-text">Ouro Verde</span>
+        </a>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="nav-menu" role="list">
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#ciclo" class="nav-link">Ciclo do Biogás</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#curiosidades" class="nav-link">Curiosidades</a></li>
+          <li><a href="#quiz" class="nav-link">Quiz</a></li>
+          <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+          <li><a href="#video" class="nav-link">Vídeo</a></li>
+          <li><a href="#quadrinhos" class="nav-link">Quadrinhos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+
+      <!-- Seção Hero -->
+      <section class="hero" id="hero" aria-label="Apresentação do projeto">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-overlay"></div>
+          <img src="https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" class="hero-img" loading="eager" />
+        </div>
+        <div class="hero-content">
+          <p class="hero-eyebrow">Paraná — Agronegócio Sustentável</p>
+          <h1 class="hero-title">O Caminho do <em>Ouro Verde</em></h1>
+          <p class="hero-subtitle">A Soja Sustentável e a Revolução do Biogás</p>
+          <p class="hero-desc">Descubra como a produção de soja no Paraná se conecta com a geração de energia limpa, transformando resíduos em riqueza e construindo um campo mais forte e sustentável.</p>
+          <div class="hero-actions">
+            <a href="#sobre" class="btn btn-primary">Explorar o Projeto</a>
+            <a href="#quiz" class="btn btn-secondary">Fazer o Quiz</a>
+          </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+          <div class="scroll-indicator"></div>
+        </div>
+      </section>
+
+      <!-- Seção Sobre -->
+      <section class="section" id="sobre" aria-labelledby="sobre-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">O Projeto</span>
+            <h2 class="section-title" id="sobre-title">Agro Forte, Futuro Sustentável</h2>
+            <p class="section-desc">O equilíbrio entre alta produtividade e preservação ambiental é possível. Veja como a tecnologia verde está transformando o campo paranaense.</p>
+          </div>
+          <div class="about-grid">
+            <article class="about-card" tabindex="0">
+              <div class="about-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <h3>Economia Circular</h3>
+              <p>Resíduos da lavoura e da produção animal que seriam descartados são reaproveitados no biodigestor, fechando o ciclo produtivo sem desperdício.</p>
+            </article>
+            <article class="about-card" tabindex="0">
+              <div class="about-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <h3>Energia Limpa</h3>
+              <p>O biogás gerado alimenta geradores elétricos, fornos e aquecedores na própria propriedade, reduzindo custos e emissões de CO₂.</p>
+            </article>
+            <article class="about-card" tabindex="0">
+              <div class="about-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4.4 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+              </div>
+              <h3>Biofertilizante</h3>
+              <p>O resíduo sólido do biodigestor (digestato) é rico em nutrientes e funciona como fertilizante orgânico, melhorando o solo e reduzindo gastos com insumos.</p>
+            </article>
+            <article class="about-card" tabindex="0">
+              <div class="about-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="40" height="40"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+              </div>
+              <h3>Autonomia Energética</h3>
+              <p>Propriedades rurais que adotam o biogás reduzem sua dependência da rede elétrica e dos combustíveis fósseis, garantindo segurança e previsibilidade.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Ciclo do Biogás -->
+      <section class="section section-dark" id="ciclo" aria-labelledby="ciclo-title">
+        <div class="container">
+          <div class="section-header section-header-light">
+            <span class="section-tag section-tag-light">Tecnologia Verde</span>
+            <h2 class="section-title section-title-light" id="ciclo-title">O Ciclo do Biogás no Campo</h2>
+            <p class="section-desc section-desc-light">Da lavoura de soja ao gerador elétrico, entenda cada etapa da cadeia de energia limpa que transforma o agronegócio paranaense.</p>
+          </div>
+          <div class="cycle-container" role="img" aria-label="Ciclo do biogás em 5 etapas">
+            <div class="cycle-steps">
+              <article class="cycle-step" data-step="1">
+                <div class="step-icon" aria-hidden="true">🌱</div>
+                <div class="step-number" aria-hidden="true">01</div>
+                <h3 class="step-title">Cultivo da Soja</h3>
+                <p class="step-desc">A soja é cultivada com tecnologia de precisão. Resíduos da colheita (palha, cascas) e efluentes da agroindústria são coletados.</p>
+              </article>
+              <div class="cycle-arrow" aria-hidden="true"></div>
+              <article class="cycle-step" data-step="2">
+                <div class="step-icon" aria-hidden="true">🐄</div>
+                <div class="step-number" aria-hidden="true">02</div>
+                <h3 class="step-title">Integração Lavoura-Pecuária</h3>
+                <p class="step-desc">Dejetos animais (suínos, bovinos) e resíduos vegetais são misturados para maximizar a produção de biogás no biodigestor.</p>
+              </article>
+              <div class="cycle-arrow" aria-hidden="true"></div>
+              <article class="cycle-step" data-step="3">
+                <div class="step-icon" aria-hidden="true">⚗️</div>
+                <div class="step-number" aria-hidden="true">03</div>
+                <h3 class="step-title">Biodigestor</h3>
+                <p class="step-desc">Dentro do biodigestor, bactérias anaeróbias decompõem a matéria orgânica sem oxigênio, liberando metano (CH₄) — o biogás.</p>
+              </article>
+              <div class="cycle-arrow" aria-hidden="true"></div>
+              <article class="cycle-step" data-step="4">
+                <div class="step-icon" aria-hidden="true">⚡</div>
+                <div class="step-number" aria-hidden="true">04</div>
+                <h3 class="step-title">Geração de Energia</h3>
+                <p class="step-desc">O biogás purificado abastece geradores de eletricidade, caldeiras e veículos na propriedade, substituindo o gás natural fóssil.</p>
+              </article>
+              <div class="cycle-arrow" aria-hidden="true"></div>
+              <article class="cycle-step" data-step="5">
+                <div class="step-icon" aria-hidden="true">🌿</div>
+                <div class="step-number" aria-hidden="true">05</div>
+                <h3 class="step-title">Biofertilizante</h3>
+                <p class="step-desc">O digestato — resíduo sólido e líquido do biodigestor — é aplicado no solo como fertilizante orgânico, reiniciando o ciclo.</p>
+              </article>
+            </div>
+          </div>
+          <div class="cycle-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="90">0</span><span class="stat-unit">%</span>
+              <p class="stat-label">redução no odor dos dejetos</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="70">0</span><span class="stat-unit">%</span>
+              <p class="stat-label">economia na conta de energia</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="3">0</span><span class="stat-unit">x</span>
+              <p class="stat-label">mais eficiente que fertilizantes químicos</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="100">0</span><span class="stat-unit">%</span>
+              <p class="stat-label">energia renovável e local</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeria / Carrossel -->
+      <section class="section" id="galeria" aria-labelledby="galeria-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Imagens</span>
+            <h2 class="section-title" id="galeria-title">A Tecnologia no Campo</h2>
+            <p class="section-desc">Conheça as faces do agronegócio sustentável paranaense em imagens.</p>
+          </div>
+        </div>
+        <div class="carousel-wrapper" role="region" aria-label="Galeria de imagens" aria-roledescription="carrossel">
+          <div class="carousel-track" id="carousel-track">
+            <figure class="carousel-slide" aria-label="Imagem 1 de 6">
+              <img src="https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Plantação de soja com folhas verdes exuberantes sob o sol" loading="lazy" />
+              <figcaption>Plantação de Soja — Paraná</figcaption>
+            </figure>
+            <figure class="carousel-slide" aria-label="Imagem 2 de 6">
+              <img src="https://images.pexels.com/photos/2132180/pexels-photo-2132180.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Vista aérea de campos agrícolas verdes e amarelos" loading="lazy" />
+              <figcaption>Campos Agrícolas — Vista Aérea</figcaption>
+            </figure>
+            <figure class="carousel-slide" aria-label="Imagem 3 de 6">
+              <img src="https://images.pexels.com/photos/1112080/pexels-photo-1112080.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Trator moderno trabalhando na colheita em campo aberto" loading="lazy" />
+              <figcaption>Colheita com Tecnologia de Precisão</figcaption>
+            </figure>
+            <figure class="carousel-slide" aria-label="Imagem 4 de 6">
+              <img src="https://images.pexels.com/photos/974314/pexels-photo-974314.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Paisagem rural verde ao entardecer com pastagem" loading="lazy" />
+              <figcaption>Integração Lavoura-Pecuária</figcaption>
+            </figure>
+            <figure class="carousel-slide" aria-label="Imagem 5 de 6">
+              <img src="https://images.pexels.com/photos/1595104/pexels-photo-1595104.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Campo verde sob céu azul com nuvens brancas" loading="lazy" />
+              <figcaption>Campo Sustentável do Paraná</figcaption>
+            </figure>
+            <figure class="carousel-slide" aria-label="Imagem 6 de 6">
+              <img src="https://images.pexels.com/photos/3568521/pexels-photo-3568521.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Painéis solares em propriedade rural representando energia renovável" loading="lazy" />
+              <figcaption>Energia Renovável na Propriedade Rural</figcaption>
+            </figure>
+          </div>
+          <button class="carousel-btn carousel-btn-prev" id="carousel-prev" aria-label="Imagem anterior">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="carousel-btn carousel-btn-next" id="carousel-next" aria-label="Próxima imagem">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+          <div class="carousel-dots" id="carousel-dots" role="list" aria-label="Indicadores de slides"></div>
+        </div>
+      </section>
+
+      <!-- Curiosidades Interativas -->
+      <section class="section section-green" id="curiosidades" aria-labelledby="curiosidades-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag section-tag-gold">Você Sabia?</span>
+            <h2 class="section-title section-title-light" id="curiosidades-title">Curiosidades sobre Energia Renovável</h2>
+            <p class="section-desc section-desc-light">Clique nos cards para revelar fatos surpreendentes sobre o agronegócio sustentável.</p>
+          </div>
+          <div class="curiosities-grid">
+            <article class="curiosity-card" tabindex="0" role="button" aria-expanded="false" aria-label="Curiosidade 1 — clique para revelar">
+              <div class="curiosity-front" aria-hidden="true">
+                <span class="curiosity-icon">🇧🇷</span>
+                <h3>Brasil no Mundo</h3>
+                <p class="curiosity-hint">Clique para saber mais</p>
+              </div>
+              <div class="curiosity-back">
+                <p>O Brasil é o <strong>2º maior produtor mundial de soja</strong>, cultivando mais de 40 milhões de hectares. O Paraná sozinho responde por cerca de <strong>19% da produção nacional</strong>.</p>
+              </div>
+            </article>
+            <article class="curiosity-card" tabindex="0" role="button" aria-expanded="false" aria-label="Curiosidade 2 — clique para revelar">
+              <div class="curiosity-front" aria-hidden="true">
+                <span class="curiosity-icon">🔥</span>
+                <h3>Poder do Biogás</h3>
+                <p class="curiosity-hint">Clique para saber mais</p>
+              </div>
+              <div class="curiosity-back">
+                <p>1 m³ de biogás equivale a <strong>0,6 litros de gasolina</strong>. Uma granja com 1.000 suínos pode gerar energia suficiente para abastecer <strong>20 residências</strong> por mês.</p>
+              </div>
+            </article>
+            <article class="curiosity-card" tabindex="0" role="button" aria-expanded="false" aria-label="Curiosidade 3 — clique para revelar">
+              <div class="curiosity-front" aria-hidden="true">
+                <span class="curiosity-icon">🌍</span>
+                <h3>Emissões de CO₂</h3>
+                <p class="curiosity-hint">Clique para saber mais</p>
+              </div>
+              <div class="curiosity-back">
+                <p>Cada tonelada de matéria orgânica processada em biodigestor evita a emissão de <strong>até 50 kg de metano</strong> na atmosfera — gás com poder estufa <strong>28x maior</strong> que o CO₂.</p>
+              </div>
+            </article>
+            <article class="curiosity-card" tabindex="0" role="button" aria-expanded="false" aria-label="Curiosidade 4 — clique para revelar">
+              <div class="curiosity-front" aria-hidden="true">
+                <span class="curiosity-icon">💧</span>
+                <h3>Água e Solo</h3>
+                <p class="curiosity-hint">Clique para saber mais</p>
+              </div>
+              <div class="curiosity-back">
+                <p>O biofertilizante melhora a <strong>capacidade de retenção de água</strong> do solo em até 30%, reduzindo a necessidade de irrigação e aumentando a resistência à seca.</p>
+              </div>
+            </article>
+            <article class="curiosity-card" tabindex="0" role="button" aria-expanded="false" aria-label="Curiosidade 5 — clique para revelar">
+              <div class="curiosity-front" aria-hidden="true">
+                <span class="curiosity-icon">🚗</span>
+                <h3>Biometano Veicular</h3>
+                <p class="curiosity-hint">Clique para saber mais</p>
+              </div>
+              <div class="curiosity-back">
+                <p>O biogás purificado (biometano) pode ser comprimido e usado como <strong>combustível veicular</strong>. Um caminhão rodando a biometano emite até <strong>80% menos CO₂</strong> que um a diesel.</p>
+              </div>
+            </article>
+            <article class="curiosity-card" tabindex="0" role="button" aria-expanded="false" aria-label="Curiosidade 6 — clique para revelar">
+              <div class="curiosity-front" aria-hidden="true">
+                <span class="curiosity-icon">🏆</span>
+                <h3>Paraná Pioneiro</h3>
+                <p class="curiosity-hint">Clique para saber mais</p>
+              </div>
+              <div class="curiosity-back">
+                <p>O Paraná é referência nacional em biogás. O estado conta com mais de <strong>300 biodigestores rurais</strong> e possui o maior programa estadual de fomento à bioenergia do Brasil.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quiz -->
+      <section class="section" id="quiz" aria-labelledby="quiz-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Teste seu Conhecimento</span>
+            <h2 class="section-title" id="quiz-title">Quiz: Agro Sustentável</h2>
+            <p class="section-desc">Responda 5 perguntas e descubra o quanto você sabe sobre soja sustentável e biogás.</p>
+          </div>
+          <div class="quiz-container" id="quiz-container" role="form" aria-label="Quiz sobre agronegócio sustentável">
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="quiz-progress-fill" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" style="width: 0%"></div>
+            </div>
+            <p class="quiz-progress-text" id="quiz-progress-text" aria-live="polite">Pergunta 1 de 5</p>
+            <div class="quiz-question-area" id="quiz-question-area">
+              <!-- Preenchido pelo JS -->
+            </div>
+            <div class="quiz-result" id="quiz-result" hidden aria-live="assertive">
+              <!-- Preenchido pelo JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefícios — Cards Expansíveis -->
+      <section class="section section-cream" id="beneficios" aria-labelledby="beneficios-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Impacto Real</span>
+            <h2 class="section-title" id="beneficios-title">Benefícios do Biogás e Biofertilizante</h2>
+            <p class="section-desc">Expanda cada card para conhecer em detalhes os impactos ambientais, econômicos e sociais desta tecnologia.</p>
+          </div>
+          <div class="benefits-grid">
+
+            <article class="benefit-card" aria-expanded="false">
+              <button class="benefit-header" aria-expanded="false" aria-controls="benefit-body-1">
+                <div class="benefit-title-group">
+                  <span class="benefit-icon" aria-hidden="true">🌱</span>
+                  <div>
+                    <h3>Benefícios Ambientais do Biogás</h3>
+                    <p class="benefit-subtitle">Menos poluição, menos emissões, mais natureza</p>
+                  </div>
+                </div>
+                <svg class="benefit-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="benefit-body" id="benefit-body-1" hidden>
+                <ul class="benefit-list">
+                  <li>Redução de até <strong>90% das emissões de metano</strong> dos dejetos animais</li>
+                  <li>Diminuição da contaminação de <strong>rios e lençóis freáticos</strong> por resíduos orgânicos</li>
+                  <li>Menor uso de fertilizantes químicos, reduzindo a <strong>eutrofização de mananciais</strong></li>
+                  <li>Substituição de combustíveis fósseis, diminuindo a <strong>pegada de carbono</strong> da propriedade</li>
+                  <li>Melhora da qualidade do ar nas proximidades das granjas e lavouras</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="benefit-card" aria-expanded="false">
+              <button class="benefit-header" aria-expanded="false" aria-controls="benefit-body-2">
+                <div class="benefit-title-group">
+                  <span class="benefit-icon" aria-hidden="true">💰</span>
+                  <div>
+                    <h3>Benefícios Econômicos do Biogás</h3>
+                    <p class="benefit-subtitle">Economia real para o produtor rural</p>
+                  </div>
+                </div>
+                <svg class="benefit-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="benefit-body" id="benefit-body-2" hidden>
+                <ul class="benefit-list">
+                  <li>Redução de <strong>50 a 70%</strong> na conta de energia elétrica da propriedade</li>
+                  <li>Possibilidade de <strong>venda de excedente energético</strong> à rede (microgeração distribuída)</li>
+                  <li>Retorno do investimento em <strong>3 a 7 anos</strong>, dependendo do porte do sistema</li>
+                  <li>Redução de gastos com <strong>tratamento de efluentes</strong> e multas ambientais</li>
+                  <li>Valorização da propriedade rural com sistema de energia própria</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="benefit-card" aria-expanded="false">
+              <button class="benefit-header" aria-expanded="false" aria-controls="benefit-body-3">
+                <div class="benefit-title-group">
+                  <span class="benefit-icon" aria-hidden="true">🌿</span>
+                  <div>
+                    <h3>Benefícios do Biofertilizante</h3>
+                    <p class="benefit-subtitle">Nutrição completa para o solo e a lavoura</p>
+                  </div>
+                </div>
+                <svg class="benefit-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="benefit-body" id="benefit-body-3" hidden>
+                <ul class="benefit-list">
+                  <li>Rico em <strong>nitrogênio, fósforo e potássio</strong> em forma prontamente assimilável pelas plantas</li>
+                  <li>Melhora a <strong>estrutura do solo</strong>, aumentando aeração e retenção de umidade</li>
+                  <li>Estimula a <strong>atividade microbiana benéfica</strong>, tornando o solo mais vivo e produtivo</li>
+                  <li>Pode reduzir em até <strong>50% o uso de fertilizantes químicos</strong>, diminuindo custos</li>
+                  <li>Produto 100% orgânico, sem resíduos tóxicos, compatível com <strong>produção agroecológica</strong></li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="benefit-card" aria-expanded="false">
+              <button class="benefit-header" aria-expanded="false" aria-controls="benefit-body-4">
+                <div class="benefit-title-group">
+                  <span class="benefit-icon" aria-hidden="true">🤝</span>
+                  <div>
+                    <h3>Benefícios Sociais e para o Produtor</h3>
+                    <p class="benefit-subtitle">Desenvolvimento humano e qualidade de vida no campo</p>
+                  </div>
+                </div>
+                <svg class="benefit-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="benefit-body" id="benefit-body-4" hidden>
+                <ul class="benefit-list">
+                  <li>Geração de <strong>renda adicional</strong> com venda de créditos de carbono no mercado voluntário</li>
+                  <li>Melhora das condições de higiene e <strong>saúde dos trabalhadores rurais</strong> (menos odor e vetores)</li>
+                  <li>Fortalece a <strong>imagem do produtor</strong> como agente de sustentabilidade</li>
+                  <li>Acesso a <strong>linhas de crédito diferenciadas</strong> (ABC+, FNO, PRONAF Eco) para sistemas de biogás</li>
+                  <li>Contribui para os <strong>ODS da ONU</strong>: energia limpa, ação climática e consumo responsável</li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Área de Vídeo -->
+      <section class="section" id="video" aria-labelledby="video-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">Assista</span>
+            <h2 class="section-title" id="video-title">Veja o Biogás em Ação</h2>
+            <p class="section-desc">Assista e entenda na prática como o biogás está transformando propriedades rurais no Brasil.</p>
+          </div>
+          <div class="video-wrapper">
+            <iframe
+              class="video-frame"
+              src="https://www.youtube.com/embed/9oN42MQjlxM?rel=0&modestbranding=1"
+              title="Biogás no Campo — Energia Limpa para o Agronegócio"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p class="video-caption">Produção de biogás em propriedades rurais — transformando resíduos em energia</p>
+        </div>
+      </section>
+
+      <!-- História em Quadrinhos -->
+      <section class="section section-cream" id="quadrinhos" aria-labelledby="quadrinhos-title">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-tag">História em Quadrinhos</span>
+            <h2 class="section-title" id="quadrinhos-title">A Aventura do Biogás</h2>
+            <p class="section-desc">Acompanhe a história do produtor João e sua descoberta da energia limpa no campo.</p>
+          </div>
+          <div class="comic-strip" role="img" aria-label="História em quadrinhos em 8 painéis: A Aventura do Biogás com o produtor João">
+            <div class="comic-panel comic-panel--wide" aria-label="Painel 1">
+              <div class="comic-scene">
+                <div class="comic-bg comic-bg--field"></div>
+                <div class="comic-character comic-character--farmer"></div>
+              </div>
+              <div class="comic-bubble comic-bubble--think">
+                <p>Minha lavoura de soja vai bem, mas e todos esses resíduos? Há tanto desperdício...</p>
+              </div>
+              <div class="comic-caption">João, produtor rural do Paraná, observa sua colheita.</div>
+            </div>
+
+            <div class="comic-panel" aria-label="Painel 2">
+              <div class="comic-scene comic-scene--meeting">
+                <div class="comic-bg comic-bg--city"></div>
+              </div>
+              <div class="comic-bubble comic-bubble--say comic-bubble--right">
+                <p>João! Ouvi falar que você tem muito resíduo orgânico. Posso te mostrar algo incrível!</p>
+              </div>
+              <div class="comic-caption">Ana, técnica da EMBRAPA, visita a propriedade.</div>
+            </div>
+
+            <div class="comic-panel" aria-label="Painel 3">
+              <div class="comic-scene">
+                <div class="comic-bg comic-bg--digester"></div>
+              </div>
+              <div class="comic-bubble">
+                <p>Isso é um biodigestor! Coloca os resíduos aqui dentro... e olha o que acontece!</p>
+              </div>
+              <div class="comic-caption">Ana apresenta o biodigestor a João.</div>
+            </div>
+
+            <div class="comic-panel" aria-label="Painel 4">
+              <div class="comic-scene comic-scene--gas">
+                <div class="comic-bubbles-anim" aria-hidden="true">
+                  <span>●</span><span>●</span><span>●</span>
+                </div>
+              </div>
+              <div class="comic-bubble comic-bubble--exclaim">
+                <p>Uau! As bactérias estão transformando tudo em GÁS!</p>
+              </div>
+              <div class="comic-caption">João vê o biogás sendo produzido naturalmente.</div>
+            </div>
+
+            <div class="comic-panel" aria-label="Painel 5">
+              <div class="comic-scene">
+                <div class="comic-bg comic-bg--energy"></div>
+              </div>
+              <div class="comic-bubble">
+                <p>Com o biogás, você gera sua própria eletricidade! Zero dependência da rede!</p>
+              </div>
+              <div class="comic-caption">O gerador a biogás ilumina toda a propriedade.</div>
+            </div>
+
+            <div class="comic-panel" aria-label="Painel 6">
+              <div class="comic-scene">
+                <div class="comic-bg comic-bg--fertilizer"></div>
+              </div>
+              <div class="comic-bubble comic-bubble--say">
+                <p>E o que sobra vira biofertilizante — o melhor adubo que sua soja já usou!</p>
+              </div>
+              <div class="comic-caption">O digestato enrichece o solo da lavoura.</div>
+            </div>
+
+            <div class="comic-panel comic-panel--wide" aria-label="Painel 7">
+              <div class="comic-scene comic-scene--celebration">
+                <div class="comic-bg comic-bg--harvest"></div>
+              </div>
+              <div class="comic-bubble comic-bubble--big">
+                <p>Colheita recorde, conta de luz zerada e ainda vendo créditos de carbono. É a economia circular!</p>
+              </div>
+              <div class="comic-caption">Um ano depois — João comemora os resultados extraordinários.</div>
+            </div>
+
+            <div class="comic-panel comic-panel--closing" aria-label="Painel 8 — conclusão">
+              <div class="comic-closing-content">
+                <p class="comic-closing-text">O futuro do campo é <strong>verde, inteligente e sustentável!</strong></p>
+                <p class="comic-closing-sub">Agro forte + Tecnologia = Paraná mais próspero</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <span class="footer-logo" aria-hidden="true">🌱</span>
+          <div>
+            <p class="footer-title">O Caminho do Ouro Verde</p>
+            <p class="footer-sub">Soja Sustentável e a Revolução do Biogás</p>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Links de navegação do rodapé">
+          <a href="#sobre">Sobre</a>
+          <a href="#ciclo">Ciclo</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#quiz">Quiz</a>
+          <a href="#beneficios">Benefícios</a>
+          <a href="#video">Vídeo</a>
+        </nav>
+        <div class="footer-theme">
+          <p class="footer-theme-label">Tema do Concurso:</p>
+          <p class="footer-theme-text">Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Projeto Educativo sobre Agronegócio Sustentável — Paraná, Brasil</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/counter.js"></script>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
